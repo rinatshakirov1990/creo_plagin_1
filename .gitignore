@@ -1,0 +1,27 @@
+# Build output
+build/
+out/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Compiled files
+*.obj
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+# Generated txt
+current_model.txt

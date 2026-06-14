@@ -1,0 +1,7 @@
+name button
+startup dll
+exec_file C:\C++\creo12\button\out\button.dll
+text_dir C:\C++\creo12\button\text
+allow_stop true
+delay_start false
+end
