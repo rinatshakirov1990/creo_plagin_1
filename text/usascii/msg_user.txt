@@ -1,1 +1,9 @@
-USER %0s
+RS_BUTTON_LABEL
+Write model name
+#
+RS_BUTTON_HELP
+Write current model name to txt
+#
+RS_BUTTON_DESC
+Writes current Creo model name to current_model.txt
+#
